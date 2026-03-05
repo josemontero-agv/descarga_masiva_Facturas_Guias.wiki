@@ -72,11 +72,13 @@ Implementar y mantener una solución robusta para descarga masiva de comprobante
 - Política documental: Selenium queda como referencia histórica/legacy, no como enfoque principal vigente.
 
 ## 9. Métricas de Éxito (KPIs)
-- KPI-01: Tiempo promedio de procesamiento mensual <= 30 minutos.
-- KPI-02: Reducción de tiempo frente al flujo anterior (2 horas) >= 75%.
-- KPI-03: Tasa de descarga exitosa >= 98% por lote.
-- KPI-04: Reprocesos manuales <= 5% por periodo.
-- KPI-05: Disponibilidad de evidencia de ejecución (logs) en 100% de corridas.
+| Indicador (KPI) | Línea base (antes) | Meta objetivo (actual) | Criterio de cumplimiento |
+| :--- | :--- | :--- | :--- |
+| Tiempo promedio de procesamiento mensual | ~2 horas por corrida | <= 30 minutos | Se cumple en corridas mensuales en condiciones operativas equivalentes |
+| Reducción de tiempo del proceso | 0% (referencia inicial) | >= 75% de mejora | Comparación contra baseline histórico de 2 horas |
+| Tasa de descarga exitosa por lote | Sin control estandarizado | >= 98% | Documentos descargados correctamente / documentos solicitados |
+| Reprocesos manuales por periodo | Alto y recurrente | <= 5% | Incidencias que requieren intervención manual sobre total de lote |
+| Evidencia de ejecución y trazabilidad | Parcial/no homogénea | 100% de corridas con logs | Toda corrida genera y conserva registro verificable |
 
 ## 10. Criterios de Aceptación
 - CA-01: Se descargan XML y PDF de documentos en alcance para un periodo objetivo.
