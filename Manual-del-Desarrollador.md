@@ -15,8 +15,11 @@ El proyecto ha sido rediseñado para separar la configuración de la lógica de 
 │   └── guias_module.py       # Lógica dual API + Scraping
 ├── run/            # Entry points (scripts ligeros)
 │   ├── descargar_comprobantes.py
-│   └── descargar_guias.py
+│   ├── descargar_guias.py
+│   └── reparar_faltantes.py
 └── tools/          # Utilidades auxiliares
+    ├── migrar_documentos_2025.py
+    └── test_odoo.py
 ```
 
 ## ⚙️ Componentes del Core
